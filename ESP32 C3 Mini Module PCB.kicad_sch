@@ -6,6 +6,52 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
+		(at 115.57 64.77)
+		(size 62.23 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3e6c5688-ecf9-47ce-9bd4-743c67af3fd6")
+		(property "Sheetname" "Shematic of esp32 c3 mini"
+			(at 115.57 64.0584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "esp32c3_mini.kicad_sch"
+			(at 115.57 111.0746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ESP32 C3 Mini Module PCB"
+				(path "/f18c565a-504c-42c3-bd45-aff5d3dc5010"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 35.56 64.77)
 		(size 57.15 45.72)
 		(exclude_from_sim no)

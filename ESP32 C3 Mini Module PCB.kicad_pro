@@ -430,7 +430,7 @@
         "uuid": "f18c565a-504c-42c3-bd45-aff5d3dc5010"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR1-10,C1-2,D1,J1,R1-3,U1",
     "variants": []
   },
   "sheets": [
@@ -441,6 +441,10 @@
     [
       "8e8403c0-ee7f-42dc-b2e9-fe9f6965e332",
       "Block Diagram"
+    ],
+    [
+      "3e6c5688-ecf9-47ce-9bd4-743c67af3fd6",
+      "Shematic of esp32 c3 mini"
     ]
   ],
   "text_variables": {},
