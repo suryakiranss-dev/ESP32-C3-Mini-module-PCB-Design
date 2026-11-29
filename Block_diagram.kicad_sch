@@ -1,0 +1,188 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b552b599-00a7-4a08-993a-7d50c2e677c5")
+	(paper "A4")
+	(title_block
+		(title "BLOCK DIAGRAM")
+		(rev "V1.0")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 49.53 101.6)
+		(end 66.04 116.84)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "07421c2b-c227-4fb9-8f40-a4f515143d48")
+	)
+	(circle
+		(center 48.26 54.61)
+		(radius 0.0001)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0e2b5730-a08b-48fe-9f9d-eae91ee87fce")
+	)
+	(rectangle
+		(start 184.15 105.41)
+		(end 245.11 120.65)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3b78166b-337f-423d-aa22-0a2027cc6b6f")
+	)
+	(rectangle
+		(start 104.775 89.535)
+		(end 156.845 144.145)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "49555b7d-8412-48a8-a15a-1f0b260367cc")
+	)
+	(rectangle
+		(start 46.99 60.96)
+		(end 69.85 76.2)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6e6880db-54db-41b8-aebf-a753866260aa")
+	)
+	(circle
+		(center 50.8 68.58)
+		(radius 0.0001)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8cb2036c-8af8-48a6-a6af-9d514bc18a34")
+	)
+	(rectangle
+		(start 49.53 127)
+		(end 66.04 142.24)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e9e5d511-c30e-4107-bce9-b062f0f70950")
+	)
+	(rectangle
+		(start 111.76 57.785)
+		(end 149.86 74.295)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f5b3023a-abea-49b0-aacc-594398045a09")
+	)
+	(text "ESP32 C1\nWROOM-02"
+		(exclude_from_sim no)
+		(at 130.81 114.3 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "03e0b3e6-6e52-4f59-80a9-d325561be1c2")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 130.81 116.84 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "1ff2b493-da9f-4900-af2d-2028fd8afb88")
+	)
+	(text "USB C"
+		(exclude_from_sim no)
+		(at 59.69 68.58 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "2ae736da-a434-4ddb-a72d-03e04c989ba8")
+	)
+	(text "BOOT BTN"
+		(exclude_from_sim no)
+		(at 57.15 95.25 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "40a82420-5b1b-4952-aba8-acacb69c92ab")
+	)
+	(text "PIN HEADER "
+		(exclude_from_sim no)
+		(at 212.09 114.3 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "560dfa9d-8eea-4d4b-abcb-b4de7c0a7397")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 132.08 116.84 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "6fe2d558-0d68-4cd2-8a5a-496ed9520cd2")
+	)
+	(text "LDO\n"
+		(exclude_from_sim no)
+		(at 132.08 67.31 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "f8b8bfb4-ee1a-4f3b-b864-4de64ba78e42")
+	)
+	(text "RESET BTN"
+		(exclude_from_sim no)
+		(at 58.42 123.19 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "f99529ba-126c-4578-af75-278a2da118ca")
+	)
+)
