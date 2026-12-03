@@ -3804,6 +3804,12 @@
 		(uuid "adfb45b7-ea7c-4f8e-9be4-b14263f4bb15")
 	)
 	(junction
+		(at 273.05 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af3bd38d-1e33-4511-bd4d-251c199198c7")
+	)
+	(junction
 		(at 190.5 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3826,6 +3832,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c6e16528-6369-4625-b89c-4c0c47847812")
+	)
+	(junction
+		(at 269.24 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d17394be-8ff4-4f2a-bfd7-1136887ca3bc")
 	)
 	(junction
 		(at 67.31 86.36)
@@ -3894,6 +3906,16 @@
 			(type default)
 		)
 		(uuid "0181006d-aab2-4b75-adb7-501d2656a961")
+	)
+	(wire
+		(pts
+			(xy 269.24 67.31) (xy 269.24 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02efbb40-0d25-4c89-9591-79d7eef3a732")
 	)
 	(wire
 		(pts
@@ -4097,6 +4119,16 @@
 	)
 	(wire
 		(pts
+			(xy 273.05 62.23) (xy 273.05 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d9342bb-8b1e-4610-9ad5-60b299bcb85f")
+	)
+	(wire
+		(pts
 			(xy 31.75 196.85) (xy 31.75 208.28)
 		)
 		(stroke
@@ -4177,6 +4209,26 @@
 	)
 	(wire
 		(pts
+			(xy 270.51 90.17) (xy 273.05 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f39b4f9-8697-4aa1-b14f-116729784bb2")
+	)
+	(wire
+		(pts
+			(xy 273.05 90.17) (xy 285.75 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f9c7ff4-cef0-4a94-ab6d-597c8365f256")
+	)
+	(wire
+		(pts
 			(xy 180.34 71.12) (xy 180.34 73.66)
 		)
 		(stroke
@@ -4234,6 +4286,16 @@
 			(type default)
 		)
 		(uuid "46c2a348-16a8-4893-a439-53f0b7793e6d")
+	)
+	(wire
+		(pts
+			(xy 257.81 67.31) (xy 269.24 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a979235-f086-4c7d-a70b-3e47ff23a424")
 	)
 	(wire
 		(pts
@@ -4314,6 +4376,16 @@
 			(type default)
 		)
 		(uuid "55d8ffe1-32bc-4452-8787-8f83362af0e1")
+	)
+	(wire
+		(pts
+			(xy 265.43 62.23) (xy 273.05 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56ae0f64-8998-4328-8b7d-5657cd3787fa")
 	)
 	(wire
 		(pts
@@ -4497,6 +4569,16 @@
 	)
 	(wire
 		(pts
+			(xy 257.81 62.23) (xy 257.81 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9da6f4d-a2aa-494c-bd34-476c4a8d85b3")
+	)
+	(wire
+		(pts
 			(xy 63.5 86.36) (xy 67.31 86.36)
 		)
 		(stroke
@@ -4517,6 +4599,16 @@
 	)
 	(wire
 		(pts
+			(xy 269.24 74.93) (xy 285.75 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b12f05c7-7819-49d4-b5a4-137b654a3ab7")
+	)
+	(wire
+		(pts
 			(xy 254 83.82) (xy 260.35 83.82)
 		)
 		(stroke
@@ -4534,6 +4626,16 @@
 			(type default)
 		)
 		(uuid "b8c51964-295a-4e31-a0f0-8ef331050e5a")
+	)
+	(wire
+		(pts
+			(xy 267.97 74.93) (xy 269.24 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd082141-1a82-4dce-93be-5678bb64bf6b")
 	)
 	(wire
 		(pts
@@ -4845,7 +4947,7 @@
 	)
 	(global_label "IO8"
 		(shape bidirectional)
-		(at 285.75 90.17 180)
+		(at 270.51 90.17 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4855,7 +4957,7 @@
 		)
 		(uuid "242b4802-3606-454a-bbb4-85ad6b9be30f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 278.5087 90.17 0)
+			(at 263.2687 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5231,7 +5333,7 @@
 	)
 	(global_label "IO2"
 		(shape bidirectional)
-		(at 285.75 74.93 180)
+		(at 267.97 74.93 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5241,7 +5343,7 @@
 		)
 		(uuid "be28c04d-9467-4a81-8f98-1a663444e40c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 278.5087 74.93 0)
+			(at 260.7287 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5659,7 +5761,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_01005_0402Metric"
 			(at 62.23 157.988 90)
 			(hide yes)
 			(show_name no)
@@ -5784,6 +5886,88 @@
 			(project "ESP32 C3 Mini Module PCB"
 				(path "/f18c565a-504c-42c3-bd45-aff5d3dc5010/3e6c5688-ecf9-47ce-9bd4-743c67af3fd6"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 265.43 58.42 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1f3599f4-2024-4d23-9d2f-e11984589199")
+		(property "Reference" "R9"
+			(at 267.97 57.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 267.97 59.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 267.208 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 265.43 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f685d569-6a86-4f06-ae91-a7abd6dad1b3")
+		)
+		(pin "1"
+			(uuid "221539b8-0420-4194-9ea2-170e7be465e3")
+		)
+		(instances
+			(project "ESP32 C3 Mini Module PCB"
+				(path "/f18c565a-504c-42c3-bd45-aff5d3dc5010/3e6c5688-ecf9-47ce-9bd4-743c67af3fd6"
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -6565,6 +6749,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 265.43 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "47d8a56b-ca72-429e-bb24-50a802037f45")
+		(property "Reference" "#PWR029"
+			(at 265.43 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 265.43 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 265.43 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 265.43 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca7c361f-0770-43c9-a8cd-47208a8387b5")
+		)
+		(instances
+			(project "ESP32 C3 Mini Module PCB"
+				(path "/f18c565a-504c-42c3-bd45-aff5d3dc5010/3e6c5688-ecf9-47ce-9bd4-743c67af3fd6"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 102.87 63.5 0)
 		(unit 1)
@@ -6637,6 +6899,88 @@
 			(project "ESP32 C3 Mini Module PCB"
 				(path "/f18c565a-504c-42c3-bd45-aff5d3dc5010/3e6c5688-ecf9-47ce-9bd4-743c67af3fd6"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 257.81 58.42 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "56eef266-27bd-48da-b043-e51cef93a9d6")
+		(property "Reference" "R8"
+			(at 260.35 57.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 260.35 59.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 259.588 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 257.81 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "66f2a424-01e5-4ce9-ab0c-911d962ed909")
+		)
+		(pin "1"
+			(uuid "63f6eb45-6bbb-4aa9-afa0-31971f1030d7")
+		)
+		(instances
+			(project "ESP32 C3 Mini Module PCB"
+				(path "/f18c565a-504c-42c3-bd45-aff5d3dc5010/3e6c5688-ecf9-47ce-9bd4-743c67af3fd6"
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -6752,7 +7096,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 250.19 85.598 90)
 			(hide yes)
 			(show_name no)
@@ -7327,7 +7671,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 261.3152 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -7533,6 +7877,84 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
+		(at 257.81 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8a513913-e2b4-48b1-b36a-987f96ba744d")
+		(property "Reference" "#PWR028"
+			(at 257.81 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 257.81 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 257.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "55a0b143-e42f-4b3e-98ea-dae408773c0e")
+		)
+		(instances
+			(project "ESP32 C3 Mini Module PCB"
+				(path "/f18c565a-504c-42c3-bd45-aff5d3dc5010/3e6c5688-ecf9-47ce-9bd4-743c67af3fd6"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
 		(at 144.78 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -7643,7 +8065,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 274.0152 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -8614,7 +9036,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_01005_0402Metric"
 			(at 75.8952 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -8696,7 +9118,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_01005_0402Metric"
 			(at 49.022 143.51 90)
 			(hide yes)
 			(show_name no)
@@ -9643,7 +10065,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 240.9952 107.95 0)
 			(hide yes)
 			(show_name no)
